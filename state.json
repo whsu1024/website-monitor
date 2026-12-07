@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-04T10:04:56.404Z",
+  "checkedAt": "2026-12-07T04:17:11.929Z",
   "urls": [
     "https://www.chromehearts.com/baccarat",
     "https://www.chromehearts.com/scents",
@@ -16,7 +16,6 @@
     "162008CRYXXX271",
     "162008CRYXXX272",
     "162045CRYXXX273",
-    "162045CRYXXX274",
     "164943XXXXXX140",
     "165064XXXXXX140",
     "172571CRYXXX273",
@@ -321,8 +320,8 @@
       "id": "162045CRYXXX274",
       "name": "+33+ Scented Candle 220g",
       "price": "500",
-      "status": "in_stock",
-      "inStock": true,
+      "status": "out_of_stock",
+      "inStock": false,
       "category": "Scents",
       "url": "https://www.chromehearts.com/scents/33-scented-candle-220g/162045CRYXXX274.html"
     },
